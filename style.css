@@ -1,0 +1,2310 @@
+/* GENEL AYARLAR */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --burgundy: #641E32;
+    --black: #151515;
+    --anthracite: #292929;
+    --gold: #D6B477;
+    --cream: #F8F6F4;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ÜST BİLGİ */
+.top-bar {
+    background: var(--burgundy);
+    color: var(--white);
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+/* HEADER */
+.site-header {
+    width: 100%;
+    min-height: 90px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--black);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span,
+.site-footer span {
+    color: var(--gold);
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.main-nav a,
+.header-actions a {
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.header-actions a:hover {
+    color: var(--gold);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quote-button {
+    background: var(--gold);
+    color: var(--black) !important;
+    padding: 11px 20px;
+    border-radius: 3px;
+    font-weight: 700;
+}
+
+/* HERO */
+.hero {
+    min-height: 620px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    background:
+        linear-gradient(90deg, rgba(15,15,15,0.96), rgba(35,15,23,0.78)),
+        url('https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=2000&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    max-width: 570px;
+    color: #e0dada;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 14px 25px;
+    border: 1px solid var(--gold);
+    transition: 0.3s;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.primary-button {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.secondary-button {
+    color: var(--white);
+}
+
+.primary-button:hover {
+    background: var(--burgundy);
+    color: var(--white);
+}
+
+.secondary-button:hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* ORTAK BÖLÜM AYARLARI */
+section {
+    padding: 90px 8%;
+    scroll-margin-top: 100px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > p {
+    color: var(--burgundy);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: var(--black);
+}
+
+.section-heading span {
+    display: block;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* HAKKIMIZDA */
+.about-section {
+    background: var(--white);
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+    color: #555;
+}
+
+/* KATEGORİLER */
+.categories-section {
+    background: var(--cream);
+}
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    padding: 25px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    color: #172b43;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    background: #172b43;
+    color: white;
+    transform: translateY(-5px);
+}
+/* HAKKIMIZDA BÖLÜMÜ */
+.about-section {
+    background: #ffffff;
+    padding: 100px 10%;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #641E32;
+    margin-bottom: 30px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 2;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* VİZYONUMUZ BÖLÜMÜ */
+.vision-section {
+    background: #641E32;
+    padding: 100px 10%;
+}
+
+.vision-content {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.vision-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #D6B477;
+    margin-bottom: 30px;
+}
+
+.vision-content p {
+    font-size: 16px;
+    line-height: 2;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    display: block;
+    color: #D6B477;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 700px) {
+    .about-section,
+    .vision-section {
+        padding: 65px 7%;
+    }
+
+    .about-content h2,
+    .vision-content h2 {
+        font-size: 32px;
+    }
+
+    .about-content p,
+    .vision-content p {
+        font-size: 14px;
+    }
+}
+/* HİZMETLER */
+.services-section {
+    background: var(--white);
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: var(--cream);
+    padding: 30px;
+    border: 1px solid #e7e0dc;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: var(--burgundy);
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.service-price {
+    color: var(--black);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.service-card button {
+    width: 100%;
+    padding: 12px;
+    background: var(--burgundy);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-card button:hover {
+    background: var(--black);
+}
+
+/* FAVORİLER VE SEPET */
+.favorites-section,
+.cart-section {
+    background: var(--cream);
+}
+
+#favorite-list,
+#cart-list,
+.portfolio-content,
+.blog-content,
+#review-list {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    color: #666;
+}
+
+.cart-item,
+.favorite-item {
+    padding: 18px;
+    margin: 12px 0;
+    background: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+#cart-total {
+    text-align: right;
+    max-width: 1000px;
+    margin: 25px auto 0;
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--burgundy);
+}
+
+/* PORTFOLYO */
+.portfolio-section {
+    background: var(--white);
+}
+
+/* FORMLAR */
+.appointment-section {
+    background: var(--black);
+    color: var(--white);
+}
+
+.appointment-section .section-heading h2,
+.quote-section .section-heading h2 {
+    color: inherit;
+}
+
+.appointment-section .section-heading > p,
+.quote-section .section-heading > p {
+    color: var(--gold);
+}
+
+#appointment-form,
+#quote-form {
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+#appointment-form input,
+#appointment-form select,
+#quote-form input,
+#quote-form select,
+#quote-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background: var(--white);
+    border-radius: 3px;
+    outline: none;
+}
+
+#appointment-form button,
+#quote-form button {
+    padding: 15px;
+    border: none;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#appointment-form button:hover,
+#quote-form button:hover {
+    background: var(--burgundy);
+    color: var(--white);
+}
+
+.quote-section {
+    background: var(--cream);
+}
+
+/* BLOG */
+.blog-section {
+    background: var(--white);
+}
+
+/* YORUMLAR */
+.reviews-section {
+    background: var(--cream);
+}
+
+/* SSS */
+.faq-section {
+    background: var(--white);
+}
+
+.faq-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq-content details {
+    background: var(--cream);
+    margin-bottom: 12px;
+    padding: 20px;
+    border-left: 4px solid var(--burgundy);
+}
+
+.faq-content summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--black);
+}
+
+.faq-content details p {
+    color: #666;
+    padding-top: 15px;
+}
+
+/* FOOTER */
+.site-footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-content h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.footer-content h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.footer-content p,
+.footer-content a {
+    display: block;
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.footer-content a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding-top: 20px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* TELEFON VE TABLET UYUMLULUĞU */
+@media (max-width: 1100px) {
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .main-nav,
+    .header-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 75px 7%;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .category-list,
+    .service-list,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-item,
+    .favorite-item {
+        flex-direction: column;
+    }
+}
+/* ANA SAYFA ÜST ALAN */
+.header {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    background: #ffffff;
+    position: relative;
+    z-index: 10;
+}
+
+.logo img {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* HAREKETLİ VİDEO ALANI */
+.hero {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0, 20, 40, 0.55),
+        rgba(0, 20, 40, 0.65)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 16px 35px;
+    background: #c99b45;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #a77a2e;
+    transform: translateY(-3px);
+}
+/* MOBİL UYUMLU TASARIM */
+
+@media (max-width: 1100px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+/* HİZMETLER BÖLÜMÜ */
+
+.services {
+    padding: 80px 7%;
+    background: #f7f8fa;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #b18a45;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #172b43;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #172b43;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+.service-price {
+    color: #b18a45;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 22px 0;
+}
+
+.service-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.service-buttons button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.add-cart {
+    background: #172b43;
+    color: white;
+    flex: 1;
+}
+
+.favorite-btn {
+    background: #f1e8d8;
+    color: #172b43;
+    font-size: 20px;
+}
+
+@media(max-width: 900px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* SEPET SAYFASI */
+
+.cart-section {
+    padding: 70px 7%;
+    background: #f7f8fa;
+    min-height: 80vh;
+}
+
+.cart-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.cart-heading h1 {
+    color: #172b43;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.cart-heading p {
+    color: #777;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.cart-items,
+.cart-summary {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item-info h3 {
+    color: #172b43;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.cart-item-info p {
+    color: #b18a45;
+    font-weight: 600;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-controls button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #f1e8d8;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.cart-item-price {
+    font-weight: 700;
+    color: #172b43;
+}
+
+.remove-item {
+    border: none;
+    background: transparent;
+    color: #d9534f;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.cart-summary h2 {
+    color: #172b43;
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    color: #555;
+}
+
+.summary-row.total {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    font-size: 19px;
+    font-weight: 800;
+    color: #172b43;
+}
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: #172b43;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.checkout-btn:hover {
+    background: #b18a45;
+}
+
+.checkout-btn:hover {
+    background: #b18a45;
+}
+
+.continue-shopping {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #172b43;
+    text-decoration: none;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.empty-cart h2 {
+    color: #172b43;
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.empty-cart a {
+    color: #b18a45;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+@media(max-width: 800px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}
+/* ÜST MENÜ DÜZENİ */
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #172b43;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* LOGO */
+.header .logo img {
+    width: 115px;
+    height: auto;
+    display: block;
+}
+
+/* MENÜ BAĞLANTILARI */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    flex: 1;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+}
+
+.navbar::-webkit-scrollbar {
+    display: none;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #c99b45;
+}
+
+/* SEPET VE FAVORİ İKONLARI */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-icons a {
+    color: #ffffff;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.header-icons a:hover {
+    color: #c99b45;
+}
+
+/* VİDEO */
+.hero {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* KÜÇÜK EKRANLAR */
+@media (max-width: 900px) {
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navbar {
+        order: 3;
+        width: 100%;
+        flex-basis: 100%;
+        justify-content: flex-start;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        height: 350px;
+    }
+}
+.category-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #172b43;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    background: #172b43;
+    color: white;
+    transform: translateY(-5px);
+}
+/* BAŞARILARIMIZ BÖLÜMÜ */
+
+.awards-section {
+    background: #F8F6F4;
+    padding: 100px 8%;
+}
+
+.awards-section .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.awards-section .section-heading > p {
+    color: #641E32;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.awards-section .section-heading h2 {
+    color: #641E32;
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.awards-section .section-heading span {
+    color: #666;
+    font-size: 16px;
+}
+
+.awards-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.award-card {
+    background: #fff;
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 4px solid #D6B477;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.award-card:hover {
+    transform: translateY(-8px);
+}
+
+.award-card h3 {
+    color: #641E32;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.award-card p {
+    color: #555;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .awards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* BAŞARILARIMIZ GÖRSELLERİ */
+
+.award-card img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+    transition: transform 0.3s ease;
+}
+
+.award-card:hover img {
+    transform: scale(1.1);
+}
+/* PORTFOLYO */
+
+.portfolio-section {
+    padding: 100px 8%;
+    background: #f7f9fc;
+}
+
+.portfolio-section .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.portfolio-section .section-heading > p {
+    color: #b58b45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.portfolio-section .section-heading h2 {
+    font-size: 38px;
+    color: #142b45;
+    margin: 12px 0;
+}
+
+.portfolio-section .section-heading span {
+    color: #68788a;
+    font-size: 15px;
+}
+
+.portfolio-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.portfolio-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 14px;
+    border: 1px solid #e8edf3;
+    box-shadow: 0 8px 25px rgba(20, 43, 69, 0.06);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 0;
+    background: #b58b45;
+    transition: height 0.35s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 35px rgba(20, 43, 69, 0.12);
+    border-color: #d5bd91;
+}
+
+.portfolio-card:hover::before {
+    height: 100%;
+}
+
+.portfolio-number {
+    display: inline-block;
+    font-size: 34px;
+    font-weight: 800;
+    color: #b58b45;
+    margin-bottom: 20px;
+}
+
+.portfolio-card h3 {
+    color: #142b45;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.portfolio-card p {
+    color: #68788a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .portfolio-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBİL */
+
+@media (max-width: 600px) {
+    .portfolio-section {
+        padding: 65px 6%;
+    }
+
+    .portfolio-content {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-section .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .portfolio-card {
+        padding: 28px 24px;
+    }
+}
+/* ONLINE RANDEVU VE TEKLİF */
+
+.appointment-section,
+.quote-section {
+    padding: 90px 8%;
+    background: #f7f9fc;
+}
+
+.appointment-section .section-heading,
+.quote-section .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.appointment-section .section-heading p,
+.quote-section .section-heading p {
+    color: #b58b45;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.appointment-section .section-heading h2,
+.quote-section .section-heading h2 {
+    color: #142b45;
+    font-size: 36px;
+}
+
+#appointment-form,
+#quote-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(20, 43, 69, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#appointment-form input,
+#appointment-form select,
+#quote-form input,
+#quote-form select,
+#quote-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dce3eb;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    font-family: inherit;
+    background: #fff;
+}
+
+#appointment-form input:focus,
+#appointment-form select:focus,
+#quote-form input:focus,
+#quote-form select:focus,
+#quote-form textarea:focus {
+    border-color: #b58b45;
+    box-shadow: 0 0 0 3px rgba(181, 139, 69, 0.12);
+}
+
+#quote-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#appointment-form button,
+#quote-form button {
+    padding: 16px;
+    border: none;
+    border-radius: 9px;
+    background: #142b45;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#appointment-form button:hover,
+#quote-form button:hover {
+    background: #b58b45;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .appointment-section,
+    .quote-section {
+        padding: 60px 6%;
+    }
+
+    #appointment-form,
+    #quote-form {
+        padding: 25px 20px;
+    }
+
+    .appointment-section .section-heading h2,
+    .quote-section .section-heading h2 {
+        font-size: 29px;
+    }
+}
+/* BLOG BÖLÜMÜ */
+
+.blog-section {
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+.blog-section .section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.blog-section .section-heading p {
+    color: #b58b45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.blog-section .section-heading h2 {
+    color: #142b45;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.blog-section .section-heading span {
+    color: #68788a;
+    font-size: 15px;
+}
+
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.blog-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #e8edf3;
+    box-shadow: 0 8px 25px rgba(20, 43, 69, 0.07);
+    transition: 0.35s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(20, 43, 69, 0.13);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-card-content {
+    padding: 28px;
+}
+
+.blog-category {
+    color: #b58b45;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.blog-card h3 {
+    color: #142b45;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.blog-card p {
+    color: #68788a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.blog-read-more {
+    color: #b58b45;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.blog-read-more:hover {
+    color: #142b45;
+    padding-left: 5px;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .blog-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBİL */
+
+@media (max-width: 600px) {
+    .blog-section {
+        padding: 65px 6%;
+    }
+
+    .blog-container {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-section .section-heading h2 {
+        font-size: 30px;
+    }
+}
+/* MÜŞTERİ YORUMLARI */
+
+.reviews-section {
+    padding: 100px 8%;
+    background: #f7f9fc;
+}
+
+.reviews-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.reviews-section .section-heading p {
+    color: #b58b45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.reviews-section .section-heading h2 {
+    color: #142b45;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.reviews-section .section-heading span {
+    color: #68788a;
+}
+
+.review-form-container {
+    max-width: 650px;
+    margin: 0 auto 60px;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(20, 43, 69, 0.07);
+}
+
+.review-form-container h3,
+.review-list-container h3 {
+    color: #142b45;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+#review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#review-form input,
+#review-form select,
+#review-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce3eb;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+#review-form input:focus,
+#review-form select:focus,
+#review-form textarea:focus {
+    border-color: #b58b45;
+}
+
+#review-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#review-form button {
+    padding: 15px;
+    background: #142b45;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#review-form button:hover {
+    background: #b58b45;
+    transform: translateY(-2px);
+}
+
+.review-list-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+#review-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.review-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #e8edf3;
+    box-shadow: 0 6px 20px rgba(20, 43, 69, 0.05);
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(20, 43, 69, 0.10);
+}
+
+.review-card h4 {
+    color: #142b45;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.review-stars {
+    color: #d2a34f;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #68788a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.review-date {
+    color: #9aa6b2;
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    #review-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .reviews-section {
+        padding: 65px 6%;
+    }
+
+    #review-list {
+        grid-template-columns: 1fr;
+    }
+
+    .review-form-container {
+        padding: 25px 20px;
+    }
+
+    .reviews-section .section-heading h2 {
+        font-size: 30px;
+    }
+}
+/* SIKÇA SORULAN SORULAR */
+
+.faq-section {
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+.faq-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-section .section-heading p {
+    color: #b58b45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.faq-section .section-heading h2 {
+    color: #142b45;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.faq-section .section-heading span {
+    color: #68788a;
+    font-size: 15px;
+}
+
+.faq-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-content details {
+    background: #f7f9fc;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.faq-content details[open] {
+    background: #ffffff;
+    border-color: #b58b45;
+    box-shadow: 0 8px 22px rgba(20, 43, 69, 0.07);
+}
+
+.faq-content summary {
+    padding: 22px 25px;
+    color: #142b45;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.faq-content summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-content summary::after {
+    content: "+";
+    color: #b58b45;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.faq-content details[open] summary::after {
+    content: "−";
+}
+
+.faq-content details p {
+    padding: 0 25px 22px;
+    color: #68788a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .faq-section {
+        padding: 65px 6%;
+    }
+
+    .faq-section .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .faq-content summary {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    .faq-content details p {
+        padding: 0 18px 18px;
+    }
+}
+/* İLETİŞİM */
+
+.contact-section {
+    padding: 100px 8%;
+    background: #f7f9fc;
+}
+
+.contact-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-section .section-heading p {
+    color: #b58b45;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.contact-section .section-heading h2 {
+    color: #142b45;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.contact-section .section-heading span {
+    color: #68788a;
+}
+
+.contact-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e8edf3;
+}
+
+.contact-icon {
+    font-size: 28px;
+}
+
+.contact-card h3 {
+    color: #142b45;
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    color: #68788a;
+    font-size: 14px;
+}
+
+.contact-message {
+    background: #142b45;
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-message h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.contact-message p {
+    color: #d5deea;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.contact-button {
+    display: inline-block;
+    width: fit-content;
+    background: #b58b45;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: #987039;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.main-footer {
+    background: #102238;
+    color: white;
+    padding: 65px 8% 0;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 45px;
+}
+
+.footer-about img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #c2cedb;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-about span {
+    color: #b58b45;
+    font-weight: 700;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #c2cedb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #b58b45;
+}
+
+.footer-contact p {
+    color: #c2cedb;
+    font-size: 14px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #aebdcd;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-section .section-heading h2 {
+        font-size: 30px;
+    }
+}
+/* YUKARI ÇIK BUTONU */
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #b58b45;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #142b45;
+    transform: translateY(-4px);
+}
+/* HİZMETLERİN GÖRÜNÜMÜ */
+
+.service-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1250px;
+    margin: 40px auto;
+}
+
+.service-card {
+    display: block;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e8edf3;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #142b45;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #68788a;
+    line-height: 1.7;
+}
+
+.service-price {
+    color: #b58b45;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.service-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+@media (max-width: 900px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================
+   İLETİŞİM BÖLÜMÜ
+========================= */
+
+.contact-section {
+    padding: 90px 8%;
+    background: #f8f6f4;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    border-left: 4px solid #641E32;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.contact-icon {
+    font-size: 30px;
+}
+
+.contact-card h3 {
+    color: #641E32;
+    margin-bottom: 8px;
+}
+
+.contact-card p,
+.contact-card a {
+    color: #555;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.contact-form-container {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.contact-form-container h3 {
+    color: #641E32;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.contact-form-container > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    border-color: #641E32;
+    box-shadow: 0 0 0 3px rgba(100,30,50,0.08);
+}
+
+#contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+#contact-form button {
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #641E32;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact-form button:hover {
+    background: #151515;
+    transform: translateY(-2px);
+}
+
+.contact-bottom {
+    text-align: center;
+    background: #641E32;
+    color: white;
+    padding: 45px 20px;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+
+.contact-bottom h3 {
+    color: #D6B477;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.contact-bottom p {
+    margin-bottom: 25px;
+}
+
+.contact-bottom a {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #D6B477;
+    color: #151515;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.contact-bottom a:hover {
+    background: white;
+}
+
+.footer {
+    background: #151515;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* MOBİL UYUMLULUK */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section {
+        padding: 60px 5%;
+    }
+
+    .contact-form-container {
+        padding: 22px;
+    }
+
+    .contact-card {
+        padding: 20px;
+    }
+
+    .contact-bottom h3 {
+        font-size: 22px;
+    }
+
+}
